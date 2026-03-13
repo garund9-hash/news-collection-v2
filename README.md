@@ -1,36 +1,50 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Neural Pulse - Real-time AI News Summarization 📰⚡
 
-## Getting Started
+Neural Pulse is a beautiful, intelligent web service that fetches the latest news using the Naver Search API and analyzes it using OpenAI's `gpt-4o` model to provide comprehensive, real-time insights. 
 
-First, run the development server:
+## ✨ Features
+- **Real-time News Fetching**: Uses Naver Search API to get the latest news articles based on keywords or time presets ("Today", "This Week").
+- **AI-Powered Summarization**: Condenses multiple news articles into a cohesive 3-4 sentence executive summary.
+- **Sentiment Analysis**: Evaluates the overall sentiment (Positive, Negative, Neutral) with confidence scoring and reasoning.
+- **Keyword Extraction**: Identifies and weighs the importance of key entities and topics.
+- **Trend Insights**: Provides analytical insights into emerging trends based on the context of the articles.
+- **Dynamic UI**: Built with Next.js, Framer Motion, and TailwindCSS for a seamless, visually stunning experience.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🚀 Getting Started
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Prerequisites
+- Node.js 18+
+- Naver Developers API Keys (Client ID & Secret)
+- OpenAI API Key
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+### Installation
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. Clone the repository and install dependencies:
+   ```bash
+   npm install
+   ```
 
-## Learn More
+2. Create a `.env.local` file in the root directory and add your API keys:
+   ```env
+   NAVER_CLIENT_ID=your_naver_client_id
+   NAVER_CLIENT_SECRET=your_naver_client_secret
+   OPENAI_API_KEY=your_openai_api_key
+   ```
 
-To learn more about Next.js, take a look at the following resources:
+3. Run the development server:
+   ```bash
+   npm run dev
+   ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+4. Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🛠️ Built With
+- **[Next.js](https://nextjs.org/)** (App Router)
+- **[Tailwind CSS](https://tailwindcss.com/)** + TailwindCSS V4 (`@theme` syntax)
+- **[Framer Motion](https://www.framer.com/motion/)** for fluid animations
+- **[Lucide React](https://lucide.dev/)** for icons
+- **Naver Search API** (News)
+- **OpenAI API** (`gpt-4o`)
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 📄 License
+This project is for demonstration and personal use.
